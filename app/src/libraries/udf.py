@@ -7,8 +7,11 @@ def cal_distance(lat1,lon1,lat2,lon2):
         * math.cos(math.radians(lat2)) * math.sin(dlon/2) * math.sin(dlon/2)
    c = 2 * math.atan2(math.sqrt(a), math.sqrt(1-a))
    d = radius * c
-   return d
+   return dw
 
 # process_supply_day + duration + recovery_weeks * 7 (days)
 def cal_lead_time(i,j,k):
    return i + j + k
+
+def hello_world():
+   return "Hello World!"
