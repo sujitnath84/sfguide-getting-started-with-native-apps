@@ -16,7 +16,7 @@ create or replace streamlit app_instance_schema.streamlit from '/libraries' main
 create or replace function app_instance_schema.cal_lead_time(i int, j int, k int)
 returns float
 language python
-runtime_version = '3.8'
+runtime_version = '3.10'
 packages = ('snowflake-snowpark-python')
 imports = ('/libraries/udf.py')
 handler = 'udf.cal_lead_time';
@@ -24,7 +24,7 @@ handler = 'udf.cal_lead_time';
 create or replace function app_instance_schema.cal_distance(slat float,slon float,elat float,elon float)
 returns float
 language python
-runtime_version = '3.8'
+runtime_version = '3.10'
 packages = ('snowflake-snowpark-python','pandas','scikit-learn==1.1.1')
 imports = ('/libraries/udf.py')
 handler = 'udf.cal_distance';
@@ -33,7 +33,7 @@ handler = 'udf.cal_distance';
 create or replace procedure app_instance_schema.billing_event(number_of_rows int)
 returns string
 language python
-runtime_version = '3.8'
+runtime_version = '3.10'
 packages = ('snowflake-snowpark-python')
 imports = ('/libraries/procs.py')
 handler = 'procs.billing_event';
